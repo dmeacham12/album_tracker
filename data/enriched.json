@@ -334,11 +334,6 @@
     "releaseYear": "2008",
     "genre": "contemporary folk"
   },
-  "Hail To The Theif::Radiohead": {
-    "art": null,
-    "releaseYear": null,
-    "genre": null
-  },
   "Watching Movies with the Sound Off::Mac Miller": {
     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/93/ce/70/93ce70cb-6d52-2731-fa4b-775a4b347f98/887158475511.jpg/600x600bb.jpg",
     "releaseYear": "2013",
@@ -398,5 +393,10 @@
     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/97/6c/10/976c100f-a903-6981-066f-7f4919bce1eb/00602498815632.rgb.jpg/600x600bb.jpg",
     "releaseYear": "2005",
     "genre": "rock"
+  },
+  "Hail To The Thief::Radiohead": {
+    "art": "https://coverartarchive.org/release-group/5c14fd50-a2f1-3672-9537-b0dad91bea2f/front-500",
+    "releaseYear": "2003",
+    "genre": "alternative rock"
   }
 }
