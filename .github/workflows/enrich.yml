@@ -1,0 +1,32 @@
+name: Enrich album data
+
+on:
+  schedule:
+    # Runs once a day at 13:00 UTC. Adjust the cron if you want it more/less often —
+    # it's cheap to run since already-cached albums are skipped.
+    - cron: '0 13 * * *'
+  workflow_dispatch: {}  # lets you trigger it manually from the Actions tab any time
+
+permissions:
+  contents: write
+
+jobs:
+  enrich:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Run enrichment script
+        run: node scripts/enrich.js
+
+      - name: Commit updated cache if it changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/enriched.json
+          git diff --cached --quiet || git commit -m "Update enriched album data"
+          git push

@@ -333,5 +333,70 @@
     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a0/37/16/a0371670-45af-e032-2ba3-483e46c6c0bd/mzi.pnyetyjq.jpg/600x600bb.jpg",
     "releaseYear": "2008",
     "genre": "contemporary folk"
+  },
+  "Hail To The Theif::Radiohead": {
+    "art": null,
+    "releaseYear": null,
+    "genre": null
+  },
+  "Watching Movies with the Sound Off::Mac Miller": {
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/93/ce/70/93ce70cb-6d52-2731-fa4b-775a4b347f98/887158475511.jpg/600x600bb.jpg",
+    "releaseYear": "2013",
+    "genre": "hip hop"
+  },
+  "Adore::The Smashing Pumpkins": {
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/ad/e1/54/ade15413-55a3-fdbf-fd3d-3bfd5474ccde/00602577016387.rgb.jpg/600x600bb.jpg",
+    "releaseYear": "1998",
+    "genre": "alternative rock"
+  },
+  "The Downward Spiral::Nine Inch Nails": {
+    "art": "https://coverartarchive.org/release-group/7c4cab8d-dead-3870-b501-93c90fd0a580/front-500",
+    "releaseYear": "1994",
+    "genre": "industrial rock"
+  },
+  "Some Rap Songs::Earl Sweatshirt": {
+    "art": "https://coverartarchive.org/release-group/9ba97882-489e-41c1-a0b4-a7c7749716e7/front-500",
+    "releaseYear": "2018",
+    "genre": "experimental hip hop"
+  },
+  "Blood Sugar Sex Magik::Red Hot Chili Peppers": {
+    "art": "https://coverartarchive.org/release-group/68bee70d-b425-3813-aca7-dd7b912c3d11/front-500",
+    "releaseYear": "1991",
+    "genre": "alternative rock"
+  },
+  "Ænima::Tool": {
+    "art": "https://coverartarchive.org/release-group/ef1e8130-dd5f-336a-85fa-4936a47342bd/front-500",
+    "releaseYear": "1996",
+    "genre": "alternative metal"
+  },
+  "Make Yourself::Incubus": {
+    "art": "https://coverartarchive.org/release-group/387aca0c-d34a-3d0c-b7e4-c1b0f73e2dae/front-500",
+    "releaseYear": "1999",
+    "genre": "alternative rock"
+  },
+  "Jar of Flies::Alice In Chains": {
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/bd/d6/37/bdd6373e-dc26-e86e-1d31-9bb1f7656968/5099747485527.jpg/600x600bb.jpg",
+    "releaseYear": "1994",
+    "genre": "grunge"
+  },
+  "(What's The Story) Morning Glory::Oasis": {
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/34/2e/cb/342ecb17-ef19-816a-4ce5-e60b9ceec161/5051961073164.jpg/600x600bb.jpg",
+    "releaseYear": "1995",
+    "genre": null
+  },
+  "For Emma, Forever Ago::Bon Iver": {
+    "art": "https://coverartarchive.org/release-group/187935b5-a0a4-3e6f-9684-48b67a5190a1/front-500",
+    "releaseYear": "2007",
+    "genre": "indie folk"
+  },
+  "Blood Bank::Bon Iver": {
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/33/80/8f/33808f93-40a8-a746-a130-237bbd015077/656605234366.jpg/600x600bb.jpg",
+    "releaseYear": "2009",
+    "genre": "art pop"
+  },
+  "Out of Exile::Audioslave": {
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/97/6c/10/976c100f-a903-6981-066f-7f4919bce1eb/00602498815632.rgb.jpg/600x600bb.jpg",
+    "releaseYear": "2005",
+    "genre": "rock"
   }
 }
