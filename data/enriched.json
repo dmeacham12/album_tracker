@@ -403,5 +403,20 @@
     "art": null,
     "releaseYear": null,
     "genre": null
+  },
+  "MM..FOOD::MF DOOM": {
+    "art": "https://coverartarchive.org/release-group/ec84ab32-eb41-3d91-a099-7a01c72f21d2/front-500",
+    "releaseYear": "2004",
+    "genre": "hip hop"
+  },
+  "Madvillainy::MF DOOM": {
+    "art": null,
+    "releaseYear": null,
+    "genre": null
+  },
+  "BORN LIKE THIS::MF DOOM": {
+    "art": null,
+    "releaseYear": null,
+    "genre": null
   }
 }
