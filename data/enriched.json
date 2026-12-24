@@ -418,5 +418,10 @@
     "art": null,
     "releaseYear": null,
     "genre": null
+  },
+  "10,000 Days::Tool": {
+    "art": "https://coverartarchive.org/release-group/ecfd0a01-57c8-3949-990a-1a950942e0e0/front-500",
+    "releaseYear": "2006",
+    "genre": "progressive metal"
   }
 }
